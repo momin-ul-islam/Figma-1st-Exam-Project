@@ -1,0 +1,40 @@
+/* Common CSS Part Start */
+
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: 0;
+}
+
+ul li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* Common CSS Part End */
+
+/* Container Part Start */
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.menuItem {
+    display: flex;
+    
+}
+.menuItem ul, li, a{
+    display: inline-block;
+    padding: 0 20px;
+}
+/* Container Part End */
+
+
